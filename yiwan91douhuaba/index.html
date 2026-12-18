@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91豆花官网_手工豆花甜品门店_91豆花品牌官网</title>
+<meta name="description" content="91豆花官网是手工豆花甜品品牌官方网站，汇集门店资讯、招牌豆花系列、外卖订购、加盟合作与品牌故事，用心呈现每一碗嫩滑豆花。">
+<meta name="keywords" content="91豆花,91豆花官网,手工豆花,豆花甜品,豆花门店,豆花加盟">
+<link rel="canonical" href="https://www.91douhua.example/">
+<meta name="theme-color" content="#0f6f5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "91豆花",
+  "url": "https://www.91douhua.example/",
+  "logo": "https://www.91douhua.example/logo.png",
+  "description": "91豆花官网，专注手工豆花甜品与现磨豆浆的连锁甜品品牌。",
+  "sameAs": ["https://www.91douhua.example/about"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-091-0091",
+    "contactType": "customer service",
+    "areaServed": "CN",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#0f6f5c;
+    --brand-deep:#0a4b3f;
+    --brand-light:#e6f4f0;
+    --accent:#e8a13a;
+    --accent-soft:#fdf1dd;
+    --ink:#1d2b28;
+    --ink-soft:#4b5c58;
+    --line:#d7e6e2;
+    --bg:#f4faf8;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(15,111,92,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-deep)}
+  button{font-family:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+
+  /* 顶部条 */
+  .topbar{background:var(--brand-deep);color:#d9f0ea;font-size:.82rem}
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;padding:.5rem 0}
+  .topbar strong{color:#fff;letter-spacing:.06em}
+
+  /* 导航 */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--brand-deep)}
+  .logo .dot{
+    width:1.9rem;height:1.9rem;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,#fff 0 18%,var(--accent) 19% 52%,var(--brand) 53% 100%);
+    box-shadow:inset 0 0 0 2px #fff, 0 2px 8px rgba(15,111,92,.35);
+  }
+  .nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+  .nav ul a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  }
+  .nav ul a:hover,.nav ul a.active{background:var(--brand-light);color:var(--brand-deep)}
+  .nav-actions{display:flex;align-items:center;gap:.5rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    border:1px solid transparent;border-radius:999px;
+    padding:.6rem 1.15rem;font-size:.92rem;font-weight:700;
+    background:var(--brand);color:#fff;transition:.25s;
+  }
+  .btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-1px)}
+  .btn.ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--brand-light);color:var(--brand-deep)}
+  .btn.accent{background:var(--accent);color:#3a2606}
+  .btn.accent:hover{background:#d8901f;color:#3a2606}
+  .burger{
+    display:none;width:2.6rem;height:2.6rem;border-radius:12px;
+    border:1px solid var(--line);background:#fff;
+    align-items:center;justify-content:center;flex-direction:column;gap:.28rem;
+  }
+  .burger span{display:block;width:1.15rem;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+  .burger.open span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#0a4b3f 0%,#0f6f5c 52%,#17957c 100%);
+    color:#eaf7f4;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+    border-radius:50%;background:radial-gradient(circle,rgba(232,161,58,.32),transparent 68%);
+    pointer-events:none;
+  }
+  .hero .wrap{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+    padding:4.2rem 0 4.6rem;position:relative;z-index:1;
+  }
+  .hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);color:#fff;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:#ffd489}
+  .hero p.lead{font-size:1.02rem;color:#cfeae3;max-width:34rem;margin:0 0 1.6rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.8rem}
+  .hero .btn.ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+  .hero .btn.ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;max-width:32rem}
+  .stat{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+    border-radius:14px;padding:.8rem .9rem;text-align:center;
+  }
+  .stat b{display:block;font-size:1.35rem;color:#ffd489}
+  .stat span{font-size:.8rem;color:#c4e3db}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.35);border:6px solid rgba(255,255,255,.14)}
+  .float-card{
+    position:absolute;left:-1.2rem;bottom:1.4rem;background:#fff;color:var(--ink);
+    border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.85rem;max-width:15rem;
+  }
+  .float-card b{color:var(--brand-deep);display:block;font-size:.95rem}
+
+  /* 通用 section */
+  section{padding:3.6rem 0}
+  section.alt{background:#fff}
+  .sec-head{max-width:46rem;margin-bottom:2rem}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+    color:var(--brand);background:var(--brand-light);padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  .sec-head p{color:var(--ink-soft);margin:0}
+
+  /* 门店信息卡片 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfded6}
+  .card h3{margin-bottom:.4rem;color:var(--brand-deep)}
+  .card p{margin:.2rem 0;color:var(--ink-soft);font-size:.94rem}
+  .icon-badge{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--accent-soft);color:#a86a10;font-size:1.2rem;margin-bottom:.7rem;font-weight:800;
+  }
+
+  /* 产品筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s;
+  }
+  .chip:hover{background:var(--brand-light);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .4rem .35rem .95rem;margin-left:auto;
+  }
+  .search-box input{
+    border:0;outline:0;background:transparent;font-size:.9rem;color:var(--ink);width:11rem;
+  }
+  .search-box button{
+    border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.35rem .9rem;font-size:.85rem;font-weight:700;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .dish{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .dish:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .dish img{aspect-ratio:16/10;object-fit:cover;background:#e9f5f2}
+  .dish-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+  .dish-body h3{font-size:1.06rem;margin:0;color:var(--brand-deep)}
+  .dish-tag{align-self:flex-start;font-size:.74rem;font-weight:700;color:#8a5a0c;background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px}
+  .dish-desc{font-size:.9rem;color:var(--ink-soft);margin:0}
+  .dish-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem}
+  .price{font-weight:800;color:var(--brand)}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:700;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+  }
+  .icon-btn:hover{background:var(--brand-light);color:var(--brand-deep)}
+  .icon-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty{color:var(--ink-soft);font-size:.95rem;padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* 故事 */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .story img{border-radius:20px;box-shadow:var(--shadow)}
+  .story p{color:var(--ink-soft)}
+  .timeline{list-style:none;margin:1.4rem 0 0;padding:0;border-left:2px solid var(--line)}
+  .timeline li{padding:0 0 1rem 1.1rem;position:relative}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:.55rem;width:11px;height:11px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 0 3px #fff;
+  }
+  .timeline b{color:var(--brand-deep)}
+
+  /* 新闻/资讯 */
+  .news-item{
+    display:flex;flex-direction:column;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.15rem 1.25rem;transition:.25s;
+  }
+  .news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .news-meta{font-size:.78rem;color:#7b8e8a;letter-spacing:.04em}
+  .news-item h3{margin:0;font-size:1.04rem}
+  .news-item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq details:last-child{border-bottom:0}
+  .faq summary{
+    cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+  .faq details[open] summary::after{content:"－"}
+  .faq details[open] summary{color:var(--brand-deep);background:var(--brand-light)}
+  .faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+
+  /* CTA 区 */
+  .cta-band{
+    background:linear-gradient(120deg,#0a4b3f,#17957c);
+    color:#eaf7f4;border-radius:22px;padding:2.4rem;display:grid;
+    grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;margin:0 auto;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.5rem}
+  .cta-band p{color:#c9e6de;margin:0}
+  .cta-band .hero-cta{margin-bottom:0}
+
+  /* 页脚 */
+  footer.site{background:#0a3d33;color:#bcdcd3;padding:2.8rem 0 1.6rem;font-size:.9rem}
+  footer.site a{color:#bcdcd3}
+  footer.site a:hover{color:#ffd489}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between}
+
+  /* 悬浮操作 */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(15,111,92,.35);
+    opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+    background:#0a3d33;color:#eaf7f4;padding:.65rem 1.15rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+    transition:.3s;z-index:90;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+    .hero-visual{order:-1}
+    .float-card{left:.6rem}
+    .grid-3,.menu-grid{grid-template-columns:repeat(2,1fr)}
+    .story{grid-template-columns:1fr}
+    .cta-band{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    .nav ul{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    .nav ul.open{max-height:24rem}
+    .nav ul li{border-top:1px solid var(--line)}
+    .nav ul a{border-radius:0;padding:.95rem 1.2rem}
+    .nav-actions .btn{display:none}
+    .grid-3,.grid-2,.menu-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr}
+    .search-box{width:100%;margin-left:0}
+    .search-box input{width:100%}
+    .topbar .wrap{font-size:.76rem}
+    section{padding:2.6rem 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>91豆花官网</strong> · 每日现磨豆浆，手工点卤豆花</span>
+    <span>全国服务热线 400-091-0091 · 营业 09:00—22:30</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>91豆花</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="mainNav">
+      <li><a href="#brand">品牌故事</a></li>
+      <li><a href="#menu">招牌菜单</a></li>
+      <li><a href="#store">门店网络</a></li>
+      <li><a href="#news">品牌资讯</a></li>
+      <li><a href="#join">加盟合作</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn accent" href="#menu">今日菜单</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle">一碗<em>91豆花</em>，把清晨的豆香留在舌尖</h1>
+        <p class="lead">91豆花官网是手工豆花甜品品牌「91豆花」的官方门户。我们坚持当日浸泡、现磨现煮、点卤成花的古法工序，把嫩滑豆花与手作配料组合成一杯可以做日常的甜品。从社区小店到城市商圈，91豆花把这份温润带到了更多街角。</p>
+        <div class="hero-cta">
+          <a class="btn accent" href="#menu">查看招牌豆花</a>
+          <a class="btn ghost" href="#store">寻找附近门店</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>420+</b><span>全国门店</span></div>
+          <div class="stat"><b>每日</b><span>现磨豆浆</span></div>
+          <div class="stat"><b>18 年</b><span>手作豆花经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=70" width="900" height="640" alt="91豆花门店每日现磨的手工豆花甜品，配红糖与花生碎">
+        <div class="float-card">
+          <b>今日现做</b>
+          现磨豆浆点卤豆花，出锅 30 分钟内最佳赏味
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="brand" class="alt" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">BRAND STORY</span>
+        <h2 id="brandTitle">91豆花的品牌故事：从一口石磨到一碗好豆花</h2>
+        <p>豆花这门手艺，讲究的是耐心。91豆花从一间街边小铺起步，把选豆、浸泡、磨浆、煮浆、点卤的每一步都做慢一点，做出可以放心每天吃的豆花甜品。</p>
+      </div>
+      <div class="story">
+        <div>
+          <p>91豆花的原料从源头开始把控。选用非转基因大豆，颗粒饱满、色泽均匀的豆子才进入浸泡池。夏天浸泡六小时，冬天延长到九小时，让豆子吸水充分、出浆细腻。磨浆后不过度加水稀释，豆浆浓度稳定，豆香才不会被糖水盖过去。</p>
+          <p>点卤是豆花成败的关键。91豆花采用传统的石膏与卤水复配点浆方式，师傅凭经验观察豆花凝结的絮状程度，慢慢推、慢慢凝，成形的豆花才能既嫩又稳，筷子夹得起，入口即化。这也是许多顾客口中「91豆花嫩滑不散」的原因。</p>
+          <p>在经典豆花之外，91豆花把甜品思路引入豆花。红糖姜汁、桂花蜜、椰奶仙草、咸口虾皮榨菜，不同的配料与豆花组合，让一碗豆花既能当早餐，也能当下午茶。</p>
+          <ol class="timeline">
+            <li><b>2008 年</b> · 首家 91豆花门店在社区街角开业，主打现磨豆浆与手工豆花。</li>
+            <li><b>2013 年</b> · 推出红糖姜汁嫩豆花，成为门店长销单品。</li>
+            <li><b>2019 年</b> · 建立标准化豆花工艺培训体系，开始连锁化运营。</li>
+            <li><b>2026 年</b> · 全国门店突破 420 家，91豆花官网同步上线菜单与门店查询。</li>
+          </ol>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" width="800" height="620" alt="91豆花门店操作台，师傅正在制作手工豆花甜品">
+      </div>
+    </div>
+  </section>
+
+  <!-- 招牌菜单 -->
+  <section id="menu" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SIGNATURE MENU</span>
+        <h2 id="menuTitle">91豆花招牌菜单：嫩豆花、豆花饮品与现磨豆浆</h2>
+        <p>按口味与场景筛选，找到你此刻想要的那一碗。点击卡片上的收藏按钮可标记心头好，收藏状态会即时保存。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="菜单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="sweet">甜口豆花</button>
+        <button class="chip" data-filter="savory">咸口豆花</button>
+        <button class="chip" data-filter="drink">豆花饮品</button>
+        <button class="chip" data-filter="soy">现磨豆浆</button>
+        <div class="search-box">
+          <label for="dishSearch" class="sr-only" style="position:absolute;left:-9999px">搜索菜单</label>
+          <input id="dishSearch" type="search" placeholder="搜索豆花、豆浆、配料" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="dish" data-cat="sweet" data-name="红糖姜汁嫩豆花" data-desc="古法点卤嫩豆花，淋老红糖与姜汁">
+          <img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="红糖姜汁嫩豆花，91豆花经典甜口豆花">
+          <div class="dish-body">
+            <span class="dish-tag">甜口豆花</span>
+            <h3>红糖姜汁嫩豆花</h3>
+            <p class="dish-desc">点卤豆花配老红糖与现榨姜汁，微辣回甘，适合冬日与早起。</p>
+            <div class="dish-foot"><span class="price">¥12</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="sweet" data-name="桂花蜜豆花" data-desc="桂花糖蜜与细豆花">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="桂花蜜豆花甜品碗，91豆花季节限定甜口豆花">
+          <div class="dish-body">
+            <span class="dish-tag">甜口豆花</span>
+            <h3>桂花蜜豆花</h3>
+            <p class="dish-desc">糖渍桂花与蜂蜜调成清亮糖蜜，豆花清香不腻，冷热皆宜。</p>
+            <div class="dish-foot"><span class="price">¥14</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="sweet" data-name="椰奶仙草豆花" data-desc="椰奶仙草搭配豆花">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="椰奶仙草豆花，91豆花夏季清爽甜品">
+          <div class="dish-body">
+            <span class="dish-tag">甜口豆花</span>
+            <h3>椰奶仙草豆花</h3>
+            <p class="dish-desc">厚椰奶、手作仙草与嫩豆花分层，冰镇后椰香更明显。</p>
+            <div class="dish-foot"><span class="price">¥16</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="savory" data-name="虾皮榨菜咸豆花" data-desc="咸口豆花配虾皮榨菜">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="虾皮榨菜咸豆花，91豆花咸口豆花系列">
+          <div class="dish-body">
+            <span class="dish-tag">咸口豆花</span>
+            <h3>虾皮榨菜咸豆花</h3>
+            <p class="dish-desc">酱香虾皮、脆榨菜、香葱与辣椒油，一碗管饱的早餐选择。</p>
+            <div class="dish-foot"><span class="price">¥13</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="savory" data-name="菌菇鸡汤咸豆花" data-desc="鸡汤菌菇咸豆花">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="菌菇鸡汤咸豆花，91豆花热气腾腾的咸口豆花">
+          <div class="dish-body">
+            <span class="dish-tag">咸口豆花</span>
+            <h3>菌菇鸡汤咸豆花</h3>
+            <p class="dish-desc">慢熬鸡汤打底，配三种菌菇与少量肉丝，暖胃不油腻。</p>
+            <div class="dish-foot"><span class="price">¥18</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="drink" data-name="豆花奶茶" data-desc="豆花作料的奶茶饮品">
+          <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="豆花奶茶饮品，91豆花豆花饮品系列">
+          <div class="dish-body">
+            <span class="dish-tag">豆花饮品</span>
+            <h3>豆花奶茶</h3>
+            <p class="dish-desc">红茶奶底加入嫩豆花与黑糖珍珠，摇匀后口感层次丰富。</p>
+            <div class="dish-foot"><span class="price">¥15</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="drink" data-name="豆花鲜果露" data-desc="豆花配新鲜水果">
+          <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="豆花鲜果露，91豆花豆花饮品与水果搭配">
+          <div class="dish-body">
+            <span class="dish-tag">豆花饮品</span>
+            <h3>豆花鲜果露</h3>
+            <p class="dish-desc">嫩豆花打底，加入当季水果与酸奶，清爽解腻。</p>
+            <div class="dish-foot"><span class="price">¥19</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="soy" data-name="原味现磨豆浆" data-desc="当日现磨原味豆浆">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="原味现磨豆浆，91豆花每日现磨饮品">
+          <div class="dish-body">
+            <span class="dish-tag">现磨豆浆</span>
+            <h3>原味现磨豆浆</h3>
+            <p class="dish-desc">当日浸泡、现磨现煮，不加香精，可冷可热，早餐标配。</p>
+            <div class="dish-foot"><span class="price">¥8</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="dish" data-cat="soy" data-name="黑芝麻豆乳" data-desc="黑芝麻现磨豆乳">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="黑芝麻豆乳，91豆花现磨豆浆系列新品">
+          <div class="dish-body">
+            <span class="dish-tag">现磨豆浆</span>
+            <h3>黑芝麻豆乳</h3>
+            <p class="dish-desc">黑芝麻研磨入浆，豆香叠加坚果香，适合午后小饿时喝。</p>
+            <div class="dish-foot"><span class="price">¥11</span><button class="icon-btn fav" type="button" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的豆花或饮品，试试「豆花」「豆浆」「咸口」这些关键词。</p>
+    </div>
+  </section>
+
+  <!-- 门店网络 -->
+  <section id="store" class="alt" aria-labelledby="storeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">STORES</span>
+        <h2 id="storeTitle">91豆花门店网络：社区店、商圈店与大学城店</h2>
+        <p>91豆花围绕「离家近、出餐快、口味稳」布局三类门店形态，让现磨豆浆与手工豆花成为随手可得的一餐。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge">社</div>
+          <h3>社区店</h3>
+          <p>面积 25—40 平方米，主打早餐与晚间甜品时段。现磨豆浆、嫩豆花现做现卖，出餐时间控制在两分钟内，适合上班族与学生。</p>
+          <p>选址集中在住宅区主出入口与菜市场周边，营业时间 06:30—22:00。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">商</div>
+          <h3>商圈店</h3>
+          <p>覆盖写字楼与购物中心，菜单以豆花饮品、豆花鲜果露为主，兼顾午后提神与轻食需求，支持双语菜单与扫码点单。</p>
+          <p>午市与晚市高峰采用双线出品，保证排队不堵。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">校</div>
+          <h3>大学城店</h3>
+          <p>联合校园周边商铺运营，价格亲民，推出大杯豆浆与豆花组合。夜间时段提供自习后的热豆花，成为学生群体的固定打卡点。</p>
+          <p>支持校园卡与线上团购核销。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.3rem">
+        <div class="card">
+          <h3>门店标准化出品</h3>
+          <p>91豆花总部门店提供统一的豆花凝固标准与温度曲线，豆花出品嫩度有实测指标，豆浆浓度按每日抽检记录。门店师傅需通过工艺考核后方可独立出餐。</p>
+        </div>
+        <div class="card">
+          <h3>到店与自提服务</h3>
+          <p>顾客可在门店扫码点单，选择堂食、打包或自提。部分门店提供豆花配料自选，花生碎、红豆、仙草冻、芋圆按需添加，口味更贴合个人习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS</span>
+        <h2 id="newsTitle">91豆花品牌资讯与门店动态</h2>
+        <p>关于新品、时令菜单与门店运营的最新消息。</p>
+      </div>
+      <div class="grid-2">
+        <article class="news-item">
+          <span class="news-meta">2026 年 12 月 · 新品</span>
+          <h3>冬季暖姜豆花上线，多城门店同步供应</h3>
+          <p>91豆花冬季菜单新增暖姜红糖豆花与桂花酒酿豆花，选用现榨姜汁与慢熬红糖，热食出品后建议十五分钟内享用。北方门店额外提供提高温度的保温杯装选项。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-meta">2026 年 11 月 · 工艺</span>
+          <h3>豆花浓度抽检上线，门店出品更稳定</h3>
+          <p>91豆花总部公布新一批豆花凝固与豆浆浓度抽检结果，全国门店合格率持续提升。抽检数据同步至门店管理后台，用于调整浸泡时长与点卤用量。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-meta">2026 年 10 月 · 门店</span>
+          <h3>社区店升级，增设豆花配料自选区</h3>
+          <p>首批 60 家社区型 91豆花门店完成改造，新增配料自选区与豆浆续杯服务。顾客可自助选择花生碎、红豆、芋圆、仙草等配料，出餐效率保持稳定。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-meta">2026 年 9 月 · 品牌</span>
+          <h3>91豆花官网菜单查询功能开放</h3>
+          <p>91豆花官网新增按口味、品类检索的菜单查询，支持甜口豆花、咸口豆花、豆花饮品与现磨豆浆四类筛选，方便顾客在到店前规划点单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加盟合作 -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FRANCHISE</span>
+        <h2 id="joinTitle">91豆花加盟合作：小面积、低工序、可复制的豆花生意</h2>
+        <p>91豆花向合作者提供从工艺培训到门店运营的完整支持体系，让手工豆花在更多人手里做出稳定口味。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge">1</div>
+          <h3>选址评估</h3>
+          <p>结合客流、周边业态与竞品密度给出评估建议，优先考虑社区出口、写字楼底商与校园周边三类位置。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">2</div>
+          <h3>工艺培训</h3>
+          <p>为期十五天的豆花工艺实操培训，覆盖浸泡、磨浆、煮浆、点卤、出品五项核心工序，考核通过后配发操作手册。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">3</div>
+          <h3>持续运营</h3>
+          <p>提供季节菜单更新、物料供应与巡店督导，按月输出经营数据复盘，帮助门店调整出品结构与备货节奏。</p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:1.8rem">
+        <div>
+          <h2>想开一家做豆花的小店？</h2>
+          <p>留下你的城市与店铺意向，91豆花加盟顾问会在工作日内与你联系，提供选址评估与投入测算参考。</p>
+        </div>
+        <div class="hero-cta">
+          <button class="btn accent" type="button" id="joinBtn">获取加盟资料</button>
+          <button class="btn ghost" type="button" id="copyBtn" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">91豆花常见问题</h2>
+        <p>关于豆花口感、保存方式、门店服务与加盟咨询的高频提问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>91豆花的豆花为什么是嫩滑的？</summary>
+          <div class="ans">91豆花采用复配点浆工艺，豆浆浓度和点卤速度都有标准控制，豆花凝固后含水量均匀，因此入口嫩滑而不易碎散。门店现点现盛，趁热或冰镇都能保持口感。</div>
+        </details>
+        <details>
+          <summary>豆花可以打包带走吗？</summary>
+          <div class="ans">可以。91豆花提供单独包装的豆花与配料，建议打包后两小时内食用。甜口豆花建议糖蜜分装，咸口豆花建议汤料分装，回家加热或冷藏后口感更好。</div>
+        </details>
+        <details>
+          <summary>现磨豆浆每天几点出锅？</summary>
+          <div class="ans">多数门店早班在 06:30 前完成第一批现磨豆浆，午市与晚市前会补充出品。具体时间以各门店当日排班为准，可在门店点单处查看当日出品时段。</div>
+        </details>
+        <details>
+          <summary>门店是否提供素食或低糖选择？</summary>
+          <div class="ans">91豆花提供低糖与无糖选项，豆花饮品可减少糖浆用量。部分咸口豆花不含肉类配料，点单时可向店员说明饮食需求，门店会做相应调整。</div>
+        </details>
+        <details>
+          <summary>如何申请加盟91豆花？</summary>
+          <div class="ans">通过91豆花官网提交城市与店铺意向，加盟顾问会联系进行选址评估与投入测算。91豆花提供十五天工艺培训与开业督导，帮助门店稳定出品。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结尾 CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">明天早上，来一碗热豆花</h2>
+          <p>91豆花全国门店每日现磨豆浆、手工点卤豆花。甜口咸口随你选，豆花饮品与现磨豆浆也一并备好。</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn accent" href="#menu">看看今日菜单</a>
+          <a class="btn ghost" href="#store" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff">查找门店</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>91豆花官网</h4>
+        <p style="margin:0 0 .6rem">手工豆花甜品品牌，坚持当日浸泡、现磨现煮、点卤成花。91豆花官网提供菜单查询、门店信息与加盟合作入口。</p>
+        <p style="margin:0">全国服务热线：400-091-0091</p>
+      </div>
+      <div>
+        <h4>产品分类</h4>
+        <ul>
+          <li><a href="#menu">甜口豆花</a></li>
+          <li><a href="#menu">咸口豆花</a></li>
+          <li><a href="#menu">豆花饮品</a></li>
+          <li><a href="#menu">现磨豆浆</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#store">门店网络</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与联系</h4>
+        <ul>
+          <li><a href="#join">加盟合作</a></li>
+          <li><a href="#join">获取加盟资料</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91豆花 保留所有权利</span>
+      <span>91豆花官网 · 手工豆花 · 现磨豆浆 · 豆花甜品</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var mainNav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('官网链接已复制，欢迎分享给朋友');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('官网链接已复制，欢迎分享给朋友');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  var joinBtn=document.getElementById('joinBtn');
+  joinBtn.addEventListener('click',function(){
+    showToast('加盟资料已登记，顾问将在工作日内联系你');
+  });
+
+  /* 菜单筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var searchInput=document.getElementById('dishSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var dishes=Array.prototype.slice.call(document.querySelectorAll('#menuGrid .dish'));
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    dishes.forEach(function(d){
+      var cat=d.getAttribute('data-cat');
+      var text=(d.getAttribute('data-name')+' '+d.getAttribute('data-desc')+' '+d.textContent).toLowerCase();
+      var matchCat=(currentCat==='all'||cat===currentCat);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      d.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible!==0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+    });
+  });
+})();
+</script>
+</body>
+  </html>
